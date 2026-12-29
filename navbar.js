@@ -72,7 +72,7 @@ class CustomNavbar extends HTMLElement {
         }
 </style>
       <nav>
-        <a href="/" class="logo">
+        <a href="index.html" class="logo">
           <i data-feather="truck"></i>
           Rural Rescue Ride
         </a>
